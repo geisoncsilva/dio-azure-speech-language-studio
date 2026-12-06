@@ -1,0 +1,23 @@
+{
+  "documentoId": "chamado_0142_suporte",
+  "idioma": "pt",
+  "sentimentoGeral": "negative",
+  "scoresConfianca": {
+    "positivo": 0.07,
+    "neutro": 0.38,
+    "negativo": 0.55
+  },
+  "frasesChave": [
+    "internet fibra óptica",
+    "500 mega",
+    "luz vermelha",
+    "home office",
+    "modem"
+  ],
+  "entidades": [
+    { "texto": "Carlos Mendes", "categoria": "Person", "confianca": 0.99 },
+    { "texto": "22 horas", "categoria": "DateTime", "confianca": 0.96 },
+    { "texto": "Jardim Botânico", "categoria": "Location", "confianca": 0.91 },
+    { "texto": "Rio de Janeiro", "categoria": "Location", "confianca": 0.98 }
+  ]
+}
